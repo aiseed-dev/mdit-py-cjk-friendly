@@ -2,6 +2,11 @@
 
 [日本語](README.md) | [English](README.en.md) | 繁體中文 | [한국어](README.ko.md)
 
+> [!IMPORTANT]
+> 本儲存庫已遷移至 [aiseed-dev/aiai-tools 的 `packages/mdit-py-cjk-friendly`](https://github.com/aiseed-dev/aiai-tools/tree/main/packages/mdit-py-cjk-friendly)(2026-12-12)。
+> 之後的開發與發佈都在那裡進行。PyPI 套件名稱 `mdit-py-cjk-friendly` 不變。
+> 本儲存庫將封存為唯讀。
+
 讓 [markdown-it-py](https://github.com/executablebooks/markdown-it-py)
 對中文、日文、韓文 (CJK) 文字友善的外掛。
 

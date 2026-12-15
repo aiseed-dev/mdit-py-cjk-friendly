@@ -2,6 +2,11 @@
 
 [日本語](README.md) | English | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
+> [!IMPORTANT]
+> This repository has moved to [`packages/mdit-py-cjk-friendly` in aiseed-dev/aiai-tools](https://github.com/aiseed-dev/aiai-tools/tree/main/packages/mdit-py-cjk-friendly) (2026-12-12).
+> Development and releases continue there. The PyPI package name `mdit-py-cjk-friendly` stays the same.
+> This repository will be archived (read-only).
+
 A [markdown-it-py](https://github.com/executablebooks/markdown-it-py) plugin
 that makes CommonMark friendly to Japanese, Chinese and Korean text.
 
